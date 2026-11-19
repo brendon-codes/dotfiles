@@ -1,0 +1,256 @@
+{
+  "version": 4,
+  "user": {
+    "language": "en",
+    "favoriteLanguages": [
+      "en"
+    ],
+    "muteSystemAudioDuringRecording": false,
+    "hotkey": "F10",
+    "toggleRecordingHotkey": false,
+    "cancelTranscriptionHotkey": "F11",
+    "repasteTranscriptionHotkey": "F12",
+    "launchAtStartup": false,
+    "releaseChannel": "stable",
+    "automaticUpdatesEnabled": true,
+    "aiCommandModesEnabled": true,
+    "disableLocalTranscriptionHistory": true,
+    "realtimeTranscription": {
+      "enabled": true,
+      "autoFormatterEnabled": false,
+      "magicFormatterSilent": false
+    },
+    "dictionary": {
+      "entries": [
+        {
+          "id": "ab715159-1d9f-495f-a95e-6a520253a5d3",
+          "incorrect": "new line",
+          "correction": "@@nl",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "e27b8516-b97c-4d3d-9b9e-89b65f5af303",
+          "incorrect": "quote",
+          "correction": " \"",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "984342f5-579d-40c8-a018-40eb39837435",
+          "incorrect": "end quote",
+          "correction": "\" ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "ce6922b3-e361-4144-9875-5de0ebd09bff",
+          "incorrect": "hyphen",
+          "correction": "-",
+          "matchMode": "smart",
+          "caseSensitive": false
+        },
+        {
+          "id": "78adf20f-b5d6-42af-ab28-cd157a8a0d04",
+          "incorrect": "dash",
+          "correction": "-",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "e6a71e3b-e4a4-4b55-b8a2-0d93c93402cf",
+          "incorrect": "list item",
+          "correction": "- ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "e6d6e8b3-3e78-4420-ac9b-eafac38ed4eb",
+          "incorrect": "open quote",
+          "correction": " \"",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "bf5cde00-ac6e-4c12-bfd1-42201f742039",
+          "incorrect": "comma",
+          "correction": ", ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "2353041e-e5ab-4462-b816-d921acdd0ca2",
+          "incorrect": "apostrophe",
+          "correction": "'",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "6b118075-8734-45ba-aa7a-424912296cb7",
+          "incorrect": "colon",
+          "correction": ":",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "4b470a02-7387-47b7-8d38-98a3c482ed5f",
+          "incorrect": "line break",
+          "correction": "\\n",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "15405cd9-5c8d-47ff-b38c-943c8fc52240",
+          "incorrect": "thank you",
+          "correction": "\\n",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "7bf69ce8-4357-48f8-b4fd-cd4e4d13a98d",
+          "incorrect": "simlink",
+          "correction": "symlink",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "58d2b129-e4ea-4f62-ad95-40fe8ced3cdc",
+          "incorrect": "newline",
+          "correction": "@@nl",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "91fa0d38-eebd-4cf3-b381-f19cd6ab85dd",
+          "incorrect": "nd",
+          "correction": "command",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "727b64d3-dffc-4733-93a3-9c0674d5a518",
+          "incorrect": "new one",
+          "correction": "@@nl",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "91cb36ad-57c5-48da-a3af-95d09c1d1001",
+          "incorrect": "slash",
+          "correction": "/",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "3cedd3dd-8cd3-4aa3-97b1-dfd9b1328303",
+          "incorrect": "number one",
+          "correction": "1. ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "dc3f47ea-550a-47eb-b308-a2798dae5e2d",
+          "incorrect": "number two",
+          "correction": "2. ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "35c63ca6-2c7d-406c-ac6a-abedd7eda4d0",
+          "incorrect": "number three",
+          "correction": "3. ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "41b50c29-d0c5-451e-a58c-f5f37caa69be",
+          "incorrect": "number four",
+          "correction": "4. ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "4df5323d-6e64-4c0d-991f-4ff82289ab75",
+          "incorrect": "number five",
+          "correction": "5. ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "4a41a3b3-cf4d-4667-bd86-63210c7ebcf3",
+          "incorrect": "number six",
+          "correction": "6. ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "2bbb231c-e5c4-4345-912a-a9bc757a8661",
+          "incorrect": "number seven",
+          "correction": "7. ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "975643e1-ac30-4804-91b5-468ce3ad15e5",
+          "incorrect": "number eight",
+          "correction": "8. ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "e66f2c38-02fd-4e2f-9cf5-141ce3b64729",
+          "incorrect": "number nine",
+          "correction": "9. ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        },
+        {
+          "id": "d7b76bbd-75e0-409e-93b1-88555db2d874",
+          "incorrect": "number ten",
+          "correction": "10. ",
+          "matchMode": "exact",
+          "caseSensitive": false
+        }
+      ],
+      "version": 1
+    },
+    "indicator": {
+      "magicFormatterDiffExpanded": true,
+      "waveformGradient": {
+        "color1Enabled": true,
+        "color1": "#7c3aed",
+        "color2Enabled": true,
+        "color2": "#e9d8fd"
+      }
+    },
+    "textInsertion": {
+      "paste": {
+        "defaultMode": "type",
+        "modeMap": {},
+        "recentTargets": [
+          {
+            "id": "alacritty",
+            "name": "Alacritty",
+            "lastUsed": 1780424394604
+          },
+          {
+            "id": "vibe-typer",
+            "name": "Vibe Typer",
+            "lastUsed": 1780420252923
+          },
+          {
+            "id": "google-chrome",
+            "name": "ChatGPT",
+            "lastUsed": 1780420044349
+          }
+        ]
+      },
+      "tonePreset": "veryCasual"
+    },
+    "lastSeenReleaseNotesVersion": "1.3.2",
+    "lastSignInEmail": "b@example.com"
+  },
+  "sync": {
+    "updatedAt": "2026-06-02T18:17:35.999Z"
+  }
+}
