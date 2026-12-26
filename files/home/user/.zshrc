@@ -76,7 +76,17 @@ alias vi="${HOME}/local/bin/nvim"
 ##
 ## Path
 ##
-export PATH="${PATH}:${HOME}/local/scripts:${HOME}/local/bin:${HOME}/.local/bin:${HOME}/.npm-global/bin:${HOME}/.npm-global-patched/bin:${HOME}/.cargo/bin:${HOME}/.bun/bin:${HOME}/go/bin"
+P0="${PATH}"
+P1="${P0}:${HOME}/local/scripts"
+P2="${P1}:${HOME}/local/bin"
+P3="${P2}:${HOME}/.local/bin"
+P4="${P3}:${HOME}/.npm-global/bin"
+P5="${P4}:${HOME}/.npm-global-patched/bin"
+P6="${P5}:${HOME}/.cargo/bin"
+P7="${P6}:${HOME}/.bun/bin"
+P8="${P7}:${HOME}/go/bin"
+P9="${P8}:/opt/homebrew/bin"
+export PATH="${P9}"
 
 ##
 ## Defaults
